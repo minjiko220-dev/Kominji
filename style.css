@@ -1133,7 +1133,6 @@ footer {
     box-shadow: 0 16px 36px rgba(8, 36, 66, 0.18);
   }
   .has-dropdown:hover .dropdown,
-  .has-dropdown:focus-within .dropdown,
   .has-dropdown.open .dropdown { display: block; }
   .dropdown a {
     min-height: 40px;

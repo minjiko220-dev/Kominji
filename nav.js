@@ -39,6 +39,12 @@
     });
   }
 
+  if (dropItem) {
+    dropItem.addEventListener("focusout", function (e) {
+      if (!dropItem.contains(e.relatedTarget)) closeDrop();
+    });
+  }
+
   document.addEventListener("click", function (e) {
     if (dropItem && !dropItem.contains(e.target)) closeDrop();
     if (nav && toggle && nav.classList.contains("open") && !nav.contains(e.target) && !toggle.contains(e.target)) {
