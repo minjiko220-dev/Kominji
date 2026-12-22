@@ -1,0 +1,905 @@
+<!DOCTYPE html>
+<html lang="ko" data-wide>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>고민지 마음연구소 | 호흡·목소리·회복탄력성 교육</title>
+<meta name="description" content="내 마음은 분명하게, 상대에게는 다정하게. 성악가 출신 회복탄력성·마음 교육자 고민지의 공식 홈페이지. 공공기관·학교·도서관 출강 및 무료 마음 캐릭터 체크.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="고민지 마음연구소 | 고민이 뜻이 되는 곳">
+<meta property="og:description" content="호흡·목소리 기반 회복탄력성 교육, 보컬 렉처 콘서트, 보이스:리추얼, 다중지능 학습심리상담.">
+<meta property="og:image" content="logo_full.jpg">
+<link rel="icon" type="image/png" href="logo_mark.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hahmlet:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+/*
+  Three off-phone forms considered:
+  1) Midnight-navy concert-hall & lecture monograph with dusty-rose ribbon markers
+  2) Warm cedar counseling-room nameplate with brass rules
+  3) Ivory clothbound book jacket with embossed navy ink
+  Chosen: (1) Midnight-navy concert-hall & lecture monograph — directly mirrors
+  @minji_ko's deep navy (#082442 / #061a30), crisp editorial white sections,
+  and dusty-to-vivid rose accents (#e8b4c6 / #f4578c), pairing Hahmlet display
+  serif with Pretendard body sans.
+*/
+
+:root {
+  --navy: #1e3a5f;
+  --navy-deep: #142843;
+  --navy-soft: #274a77;
+  --rose: #e9c0b8;
+  --pink: #d48980;
+  --paper: #f6f7fa;
+  --white: #ffffff;
+  --ink: #132236;
+  --muted: #516176;
+  --line: rgba(30, 58, 95, 0.12);
+  --line-dark: rgba(255, 255, 255, 0.15);
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: "Pretendard", -apple-system, BlinkMacSystemFont, sans-serif;
+  background: var(--paper);
+  color: var(--ink);
+  line-height: 1.62;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+  padding-bottom: env(safe-area-inset-bottom);
+}
+
+img { display: block; max-width: 100%; height: auto; }
+a { color: inherit; text-decoration: none; }
+
+.serif { font-family: "Hahmlet", Georgia, serif; }
+
+.container {
+  width: 100%;
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Header */
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: rgba(20, 40, 67, 0.94);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--line-dark);
+}
+.topbar-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  height: 58px;
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #fff;
+  min-width: 0;
+}
+.brand-mark {
+  width: 34px;
+  height: 34px;
+  flex: 0 0 34px;
+  object-fit: contain;
+}
+.brand-text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.15;
+}
+.brand-text strong {
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  white-space: nowrap;
+}
+.brand-text span {
+  font-size: 11px;
+  color: var(--rose);
+  letter-spacing: 0.04em;
+}
+.nav-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 36px;
+  padding: 0 14px;
+  border-radius: 999px;
+  background: var(--pink);
+  color: #fff;
+  font-size: 13px;
+  font-weight: 700;
+  white-space: nowrap;
+  transition: transform .15s ease, opacity .15s ease;
+}
+.nav-cta:active { transform: scale(0.97); }
+
+/* Preview Banner */
+.mockup-strip {
+  background: var(--navy-soft);
+  color: rgba(255,255,255,0.88);
+  font-size: 12px;
+  text-align: center;
+  padding: 7px 14px;
+  border-bottom: 1px solid var(--line-dark);
+}
+.mockup-strip b { color: var(--rose); }
+
+/* Hero */
+.hero {
+  background: radial-gradient(circle at 82% 18%, #2b5282 0%, var(--navy) 48%, var(--navy-deep) 100%);
+  color: #fff;
+  padding: 40px 0 46px;
+}
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 28px;
+  align-items: center;
+}
+.hero-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--rose);
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 14px;
+}
+.hero-kicker::before {
+  content: "";
+  width: 22px;
+  height: 2px;
+  background: var(--pink);
+  border-radius: 2px;
+}
+.hero h1 {
+  font-size: clamp(28px, 6.6vw, 46px);
+  line-height: 1.24;
+  letter-spacing: -0.028em;
+  font-weight: 600;
+  margin-bottom: 16px;
+  word-break: keep-all;
+}
+.hero h1 em {
+  font-style: normal;
+  color: var(--rose);
+}
+.hero-lead {
+  color: rgba(255,255,255,0.82);
+  font-size: 15.5px;
+  line-height: 1.65;
+  margin-bottom: 24px;
+  word-break: keep-all;
+  max-width: 520px;
+}
+.btn-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 46px;
+  padding: 0 20px;
+  border-radius: 12px;
+  font-size: 14.5px;
+  font-weight: 700;
+  transition: transform .15s ease, background .15s ease;
+  cursor: pointer;
+  border: none;
+}
+.btn:active { transform: scale(0.97); }
+.btn-primary {
+  background: var(--pink);
+  color: #fff;
+}
+.btn-outline-light {
+  background: rgba(255,255,255,0.09);
+  color: #fff;
+  border: 1px solid rgba(255,255,255,0.28);
+}
+.btn-navy {
+  background: var(--navy);
+  color: #fff;
+}
+.hero-media {
+  position: relative;
+  border-radius: 18px;
+  overflow: hidden;
+  border: 1px solid rgba(255,255,255,0.16);
+  box-shadow: 0 18px 42px rgba(0,0,0,0.34);
+  background: var(--navy-deep);
+}
+.hero-media img {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  object-position: center top;
+}
+.hero-caption {
+  padding: 12px 15px;
+  background: rgba(5, 22, 41, 0.92);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  font-size: 12.5px;
+  color: rgba(255,255,255,0.85);
+}
+.hero-caption strong { color: #fff; }
+.hero-caption a { color: var(--rose); font-weight: 600; white-space: nowrap; }
+
+/* Proof strip */
+.proof {
+  background: var(--white);
+  border-bottom: 1px solid var(--line);
+  padding: 22px 0;
+}
+.proof-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+.proof-item {
+  border-left: 2px solid var(--rose);
+  padding-left: 12px;
+}
+.proof-item strong {
+  display: block;
+  font-size: 17px;
+  font-weight: 800;
+  color: var(--navy);
+  letter-spacing: -0.02em;
+}
+.proof-item span {
+  font-size: 12.5px;
+  color: var(--muted);
+}
+
+/* Sections */
+.section {
+  padding: 48px 0;
+}
+.section-dark {
+  background: var(--navy-deep);
+  color: #fff;
+}
+.section-white {
+  background: var(--white);
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+.sec-head {
+  margin-bottom: 24px;
+}
+.sec-head h2 {
+  font-size: clamp(22px, 4.8vw, 32px);
+  line-height: 1.3;
+  letter-spacing: -0.024em;
+  color: var(--navy);
+  word-break: keep-all;
+}
+.section-dark .sec-head h2 { color: #fff; }
+.sec-head p {
+  margin-top: 8px;
+  font-size: 14.5px;
+  color: var(--muted);
+  word-break: keep-all;
+}
+.section-dark .sec-head p { color: rgba(255,255,255,0.75); }
+
+/* Mind Check Feature */
+.check-box {
+  background: linear-gradient(135deg, #0b2c50 0%, #071e38 100%);
+  color: #fff;
+  border-radius: 22px;
+  padding: 26px 22px;
+  box-shadow: 0 14px 36px rgba(8,36,66,0.16);
+}
+.check-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+.pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 5px 11px;
+  border-radius: 999px;
+  background: rgba(232,180,198,0.18);
+  color: var(--rose);
+  font-size: 12px;
+  font-weight: 600;
+}
+.check-box h3 {
+  font-size: clamp(21px, 4.6vw, 28px);
+  line-height: 1.32;
+  margin-bottom: 10px;
+  word-break: keep-all;
+}
+.check-box > p {
+  color: rgba(255,255,255,0.82);
+  font-size: 14.5px;
+  margin-bottom: 18px;
+  word-break: keep-all;
+}
+.axes-row {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 6px;
+  margin-bottom: 16px;
+}
+.axis-chip {
+  background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(255,255,255,0.14);
+  border-radius: 10px;
+  padding: 9px 4px;
+  text-align: center;
+  font-size: 12.5px;
+  font-weight: 700;
+  color: #fff;
+}
+.axis-chip small {
+  display: block;
+  font-size: 11px;
+  font-weight: 400;
+  color: var(--rose);
+  margin-top: 2px;
+}
+.friends-line {
+  font-size: 13px;
+  color: rgba(255,255,255,0.78);
+  margin-bottom: 20px;
+  padding-top: 12px;
+  border-top: 1px solid rgba(255,255,255,0.12);
+}
+.friends-line strong { color: #fff; }
+.check-note {
+  margin-top: 12px;
+  font-size: 12px;
+  color: rgba(255,255,255,0.62);
+}
+
+/* Program Tabs */
+.tab-strip {
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  padding-bottom: 6px;
+  margin-bottom: 18px;
+  scrollbar-width: none;
+  min-width: 0;
+}
+.tab-strip::-webkit-scrollbar { display: none; }
+.tab-btn {
+  flex: 0 0 auto;
+  min-height: 44px;
+  padding: 0 16px;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  background: var(--white);
+  color: var(--navy);
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all .15s ease;
+}
+.tab-btn.active {
+  background: var(--navy);
+  color: #fff;
+  border-color: var(--navy);
+}
+.program-panel {
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  padding: 24px 20px;
+}
+.program-panel h3 {
+  font-size: 21px;
+  color: var(--navy);
+  margin-bottom: 8px;
+  letter-spacing: -0.02em;
+}
+.program-tagline {
+  color: var(--pink);
+  font-weight: 700;
+  font-size: 14.5px;
+  margin-bottom: 16px;
+  word-break: keep-all;
+}
+.spec-list {
+  display: grid;
+  gap: 12px;
+  border-top: 1px solid var(--line);
+  padding-top: 16px;
+}
+.spec-row {
+  display: grid;
+  grid-template-columns: 76px 1fr;
+  gap: 10px;
+  font-size: 14px;
+}
+.spec-row dt {
+  color: var(--muted);
+  font-weight: 700;
+}
+.spec-row dd {
+  color: var(--ink);
+  word-break: keep-all;
+}
+
+/* About & Broadcast */
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 22px;
+  align-items: center;
+}
+.about-photo {
+  border-radius: 16px;
+  overflow: hidden;
+  border: 1px solid var(--line-dark);
+}
+.about-photo img {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  object-position: center top;
+}
+.about-quote {
+  font-size: clamp(20px, 4.4vw, 25px);
+  line-height: 1.4;
+  color: var(--rose);
+  margin-bottom: 14px;
+  word-break: keep-all;
+}
+.about-body {
+  font-size: 14.5px;
+  color: rgba(255,255,255,0.84);
+  margin-bottom: 16px;
+  word-break: keep-all;
+}
+.history-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+.history-chip {
+  font-size: 12.5px;
+  color: rgba(255,255,255,0.9);
+  background: rgba(255,255,255,0.09);
+  border: 1px solid rgba(255,255,255,0.16);
+  padding: 6px 11px;
+  border-radius: 8px;
+}
+
+/* Books */
+.books-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
+.book-card {
+  display: grid;
+  grid-template-columns: 96px 1fr;
+  gap: 16px;
+  align-items: center;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 16px;
+}
+.book-card img {
+  width: 96px;
+  border-radius: 8px;
+  box-shadow: 0 8px 18px rgba(8,36,66,0.16);
+}
+.book-card h3 {
+  font-size: 17px;
+  color: var(--navy);
+  margin-bottom: 4px;
+}
+.book-card .book-sub {
+  font-size: 12.5px;
+  color: var(--pink);
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+.book-card p {
+  font-size: 13.5px;
+  color: var(--muted);
+  word-break: keep-all;
+}
+
+/* Institutions */
+.org-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+}
+.org-tag {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  color: var(--navy);
+  padding: 8px 13px;
+  border-radius: 10px;
+  font-size: 13.5px;
+  font-weight: 600;
+}
+
+/* Footer / Inquiry */
+.contact-box {
+  background: var(--navy);
+  color: #fff;
+  border-radius: 20px;
+  padding: 28px 22px;
+}
+.contact-box h2 {
+  font-size: clamp(22px, 4.6vw, 30px);
+  margin-bottom: 8px;
+  color: #fff;
+}
+.contact-box > p {
+  color: rgba(255,255,255,0.8);
+  font-size: 14.5px;
+  margin-bottom: 20px;
+  word-break: keep-all;
+}
+.contact-actions {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 10px;
+}
+.contact-line {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 50px;
+  padding: 0 16px;
+  border-radius: 12px;
+  background: rgba(255,255,255,0.09);
+  border: 1px solid rgba(255,255,255,0.16);
+  font-size: 14.5px;
+  font-weight: 600;
+  color: #fff;
+}
+.contact-line span:last-child { color: var(--rose); font-size: 13px; }
+.feedback-cta {
+  margin-top: 18px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(255,255,255,0.14);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.feedback-cta small {
+  color: rgba(255,255,255,0.72);
+  font-size: 12.5px;
+}
+footer {
+  padding: 24px 0 36px;
+  text-align: center;
+  font-size: 12px;
+  color: var(--muted);
+}
+
+/* Desktop / Wide Layout */
+@media (min-width: 780px) {
+  .container { padding: 0 32px; }
+  .hero { padding: 64px 0 70px; }
+  .hero-grid { grid-template-columns: 1.08fr 1fr; gap: 44px; }
+  .proof-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .section { padding: 68px 0; }
+  .about-grid { grid-template-columns: 1.05fr 1fr; gap: 40px; }
+  .books-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .contact-actions { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .check-box { padding: 36px 36px; }
+  .feedback-cta { flex-direction: row; align-items: center; justify-content: space-between; }
+}
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="container topbar-inner">
+    <a class="brand" href="#top">
+      <img class="brand-mark" src="logo_mark.png" alt="고민지 마음연구소 로고">
+      <div class="brand-text">
+        <strong>고민지 마음연구소</strong>
+        <span>KOMINJI · MIND LAB</span>
+      </div>
+    </a>
+    <a class="nav-cta" href="#contact">강연 문의</a>
+  </div>
+</header>
+
+<main id="top">
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <div class="hero-kicker">고민이 뜻이 되는 곳 · 호흡 · 목소리 · 회복탄력성</div>
+        <h1 class="serif">내 마음은 <em>분명하게</em>,<br>상대에게는 <em>다정하게</em>.</h1>
+        <p class="hero-lead">
+          성악가 출신 회복탄력성·마음 교육자 고민지와 함께,<br>
+          스트레스를 견디는 습관에서 내 몸과 목소리로 다루는 힘으로 나아갑니다.
+        </p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#contact">강연·출강 문의하기</a>
+          <a class="btn btn-outline-light" href="#mind-check">3분 무료 마음 체크</a>
+        </div>
+      </div>
+
+      <div class="hero-media">
+        <img src="tv_smile.jpg" alt="한국시니어TV S클래스 165회 고민지 강사 방송 화면">
+        <div class="hero-caption">
+          <div><strong>한국시니어TV 《S클래스》</strong> 164·165회 출연</div>
+          <a href="https://youtu.be/acole7c3f5s" target="_blank" rel="noopener">영상 보기 →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROOF STRIP -->
+  <section class="proof">
+    <div class="container proof-grid">
+      <div class="proof-item">
+        <strong>방송</strong>
+        <span>시니어TV 《S클래스》 164·165회</span>
+      </div>
+      <div class="proof-item">
+        <strong>저서</strong>
+        <span>《마음을 닮은 목소리》</span>
+      </div>
+      <div class="proof-item">
+        <strong>교육</strong>
+        <span>공공기관 · 복지 · 평생학습</span>
+      </div>
+      <div class="proof-item">
+        <strong>전공 · 연구</strong>
+        <span>성악 | 호흡·목소리를 활용한 회복탄력성</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- FREE MIND CHECK -->
+  <section class="section" id="mind-check">
+    <div class="container">
+      <div class="check-box">
+        <div class="check-meta">
+          <span class="pill">무료 자기이해 체험</span>
+          <span class="pill">15문항 · 약 3분</span>
+          <span class="pill">이름·연락처 수집 없음</span>
+        </div>
+        <h3 class="serif">나의 마음을 닮은 캐릭터는 무엇일까요?</h3>
+        <p>
+          교육 전·직후·1주 후 변화를 스스로 돌아볼 수 있는 체험형 진단입니다.
+          개인·학부모·공공기관·교육기관·기업 참여 목적에 맞춘 결과를 바로 확인해 보세요.
+        </p>
+
+        <div class="axes-row" aria-label="다섯 가지 자기이해 영역">
+          <div class="axis-chip">관찰<small>OBSERVE</small></div>
+          <div class="axis-chip">이해<small>UNDERSTAND</small></div>
+          <div class="axis-chip">조절<small>REGULATE</small></div>
+          <div class="axis-chip">표현<small>EXPRESS</small></div>
+          <div class="axis-chip">통합<small>INTEGRATE</small></div>
+        </div>
+
+        <div class="friends-line">
+          <strong>6가지 마음 친구:</strong> 관찰자 여우 · 탐구자 부엉이 · 조율자 거북이 · 소통자 토끼 · 실천가 비버 · 마음 여행자 펭귄
+        </div>
+
+        <a class="btn btn-primary" href="https://kominji-mind-check.airyion128.chatgpt.site/" target="_blank" rel="noopener">
+          무료 마음 캐릭터 체크 시작하기 →
+        </a>
+        <div class="check-note">
+          * 성인 교육용 자기점검 체험판이며 심리진단이 아닙니다. 버튼 클릭 시 체험 페이지로 바로 이동합니다.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROGRAMS -->
+  <section class="section section-white" id="programs">
+    <div class="container">
+      <div class="sec-head">
+        <h2 class="serif">기관·대상 맞춤형 교육 프로그램</h2>
+        <p>강의 목적과 시간에 맞춰 60분 특강부터 5회 정규 과정까지 유연하게 구성합니다.</p>
+      </div>
+
+      <div class="tab-strip" role="tablist" aria-label="프로그램 선택">
+        <button class="tab-btn active" type="button" data-tab="resilience" role="tab" aria-selected="true">회복탄력성 교육</button>
+        <button class="tab-btn" type="button" data-tab="concert" role="tab" aria-selected="false">콘서트형 강연</button>
+        <button class="tab-btn" type="button" data-tab="ritual" role="tab" aria-selected="false">보이스:리추얼</button>
+        <button class="tab-btn" type="button" data-tab="counsel" role="tab" aria-selected="false">학습심리상담</button>
+      </div>
+
+      <div class="program-panel" id="program-panel"></div>
+    </div>
+  </section>
+
+  <!-- ABOUT & BROADCAST -->
+  <section class="section section-dark" id="about">
+    <div class="container about-grid">
+      <div class="about-photo">
+        <img src="tv_quote.jpg" alt="나를 지키는 선은 담장 아닌 입술 방송 장면">
+      </div>
+      <div>
+        <div class="about-quote serif">“나를 지키는 선은<br>담장이 아니라 입술입니다.”</div>
+        <p class="about-body">
+          충남대학교에서 성악을 전공한 뒤, 수많은 사람의 숨과 목소리 앞에서 마음을 읽어 왔습니다.
+          따뜻하게 안아 주면서도 지금 나에게 필요한 기준을 정확하게 짚어 주는 실전형 교육을 지향합니다.
+        </p>
+        <div class="history-chips">
+          <span class="history-chip">고민지 마음연구소</span>
+          <span class="history-chip">다중지능연구소 세종 센터장</span>
+          <span class="history-chip">(사)한국강사협회 강사회원</span>
+          <span class="history-chip">문화예술교육사 2급</span>
+        </div>
+        <a class="btn btn-outline-light" href="https://youtu.be/acole7c3f5s" target="_blank" rel="noopener">
+          시니어TV 165회 풀영상 보기 →
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- BOOKS & ARCHIVE -->
+  <section class="section section-white" id="books">
+    <div class="container">
+      <div class="sec-head">
+        <h2 class="serif">저서 · 워크북 · 출강 기관</h2>
+        <p>무대와 현장에서 쌓아 온 이야기를 책과 실습 워크북으로 남깁니다.</p>
+      </div>
+
+      <div class="books-grid">
+        <article class="book-card">
+          <img src="book_cover.jpg" alt="마음을 닮은 목소리 표지">
+          <div>
+            <h3>《마음을 닮은 목소리》</h3>
+            <div class="book-sub">단독 저서 · 담다 · 2026.05</div>
+            <p>호흡과 목소리를 통해 내 마음의 자리를 찾아가는 융합보컬 에세이. 2027년 1월 공저 《괜찮은 인생》에도 참여했습니다.</p>
+          </div>
+        </article>
+
+        <article class="book-card">
+          <img src="workbook_cover.jpg" alt="보이스 리추얼 워크북 표지">
+          <div>
+            <h3>〈보이스:리추얼〉 워크북</h3>
+            <div class="book-sub">48쪽 자체 제작 실습 교재</div>
+            <p>감정과 몸의 신호를 기록하고 일상 속 호흡·발성 루틴을 직접 설계하는 워크북입니다.</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="org-list" aria-label="주요 출강 기관">
+        <span class="org-tag">대전지방경찰청</span>
+        <span class="org-tag">세종소방본부</span>
+        <span class="org-tag">중랑구청 (2년 연속)</span>
+        <span class="org-tag">청주복지재단</span>
+        <span class="org-tag">대전과학기술대학교</span>
+        <span class="org-tag">세종시의용소방대</span>
+        <span class="org-tag">2027 세종시민대학 집현전</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="contact-box">
+        <h2 class="serif">강연 · 출강 · 협업 문의</h2>
+        <p>대상과 희망 일정을 편하게 남겨 주시면 맞춤 커리큘럼과 강사 프로필을 보내 드립니다. (대전·세종·공주·청주 및 전국 출강)</p>
+
+        <div class="contact-actions">
+          <a class="contact-line" href="tel:01024370664">
+            <span>010-2437-0664</span>
+            <span>전화 연결 →</span>
+          </a>
+          <a class="contact-line" href="mailto:1234wisdom@naver.com">
+            <span>1234wisdom@naver.com</span>
+            <span>메일 보내기 →</span>
+          </a>
+        </div>
+
+        <div class="feedback-cta">
+          <small>채널에서도 고민지 마음연구소의 소식과 칼럼을 만나실 수 있습니다.</small>
+          <div class="btn-row">
+            <a class="btn btn-outline-light" href="https://www.instagram.com/minji__ko/" target="_blank" rel="noopener">인스타그램</a>
+            <a class="btn btn-outline-light" href="https://brunch.co.kr/@minjiko" target="_blank" rel="noopener">브런치</a>
+            <a class="btn btn-primary" href="https://kominji-mind-check.airyion128.chatgpt.site/" target="_blank" rel="noopener">무료 마음 체크</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    <img src="logo_full.jpg" alt="고민지 마음연구소 · 고민이 뜻이 되는 곳" style="width:min(320px, 82vw); border-radius:14px; margin:0 auto 14px; box-shadow:0 8px 24px rgba(30,58,95,0.14);">
+    © 2026 고민지 마음연구소 · KOMINJI · MIND LAB
+  </div>
+</footer>
+
+<script>
+const PROGRAMS = {
+  resilience: {
+    title: "회복탄력성 · 감정노동 관리 교육",
+    tagline: "스트레스를 견디는 사람에서, 스트레스를 다룰 줄 아는 사람으로.",
+    target: "공공기관 · 공무원 · 교사 · 상담사 · 사회복지사 · 기업 임직원",
+    purpose: "민원·조직 스트레스 관리, 정서적 소진(번아웃) 예방, 자기조절 역량 강화",
+    format: "심리교육 + 호흡·목소리 실습 + 무료 사전/사후 자기점검 연계 (90~120분 / 맞춤형)"
+  },
+  concert: {
+    title: "콘서트형 강연 (보컬 렉처 콘서트)",
+    tagline: "지식만 남는 강연이 아닌, 삶의 태도를 돌아보게 하는 라이브 무대.",
+    target: "공공기관 · 기업 · 교육기관 · 도서관 · 문화행사 · 학부모 연수",
+    purpose: "정서적 환기, 자기성찰, 말과 목소리로 회복하는 위로와 공감",
+    format: "인문학적 강연 + 저서 스토리텔링 + 라이브 성악 연주 (60분 · 90분)"
+  },
+  ritual: {
+    title: "보이스:리추얼 (정규 워크숍)",
+    tagline: "감정을 억누르는 습관에서 벗어나, 내 몸과 마음을 조절하는 기술.",
+    target: "일상 속 긴장과 스트레스를 관리하고 싶은 성인 · 평생학습 기관",
+    purpose: "몸·호흡·목소리 신호 알아차리기, 정서조절, 일상 회복 루틴 설계",
+    format: "5회 × 120분 (또는 90분 맞춤형 조정) · 48쪽 자체 워크북 실습 포함"
+  },
+  counsel: {
+    title: "다중지능 학습심리상담 · 부모교육",
+    tagline: "분류하는 검사가 아닌, 아이와 나를 이해하는 실마리를 찾습니다.",
+    target: "유아 · 아동 · 청소년 · 성인 · 학부모 및 가족",
+    purpose: "자기이해, 강점 발견, 부모-자녀 소통 회복, 개인별 학습·성장 방향 탐색",
+    format: "다중지능검사 · 4ATT 성격유형 분석 · 1:1 맞춤형 해석상담 및 결과 리포트"
+  }
+};
+
+const panel = document.getElementById("program-panel");
+function renderProgram(key) {
+  const p = PROGRAMS[key];
+  panel.innerHTML = `
+    <h3 class="serif">${p.title}</h3>
+    <div class="program-tagline">${p.tagline}</div>
+    <dl class="spec-list">
+      <div class="spec-row"><dt>대상</dt><dd>${p.target}</dd></div>
+      <div class="spec-row"><dt>목적</dt><dd>${p.purpose}</dd></div>
+      <div class="spec-row"><dt>구성</dt><dd>${p.format}</dd></div>
+    </dl>
+  `;
+}
+
+document.querySelectorAll(".tab-btn").forEach(btn => {
+  btn.addEventListener("click", () => {
+    document.querySelectorAll(".tab-btn").forEach(b => {
+      b.classList.remove("active");
+      b.setAttribute("aria-selected", "false");
+    });
+    btn.classList.add("active");
+    btn.setAttribute("aria-selected", "true");
+    renderProgram(btn.dataset.tab);
+  });
+});
+
+renderProgram("resilience");
+</script>
+</body>
+</html>
