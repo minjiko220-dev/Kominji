@@ -437,6 +437,7 @@ small,
   letter-spacing: -0.02em;
 }
 .proof-item span { font-size: 12.5px; color: var(--muted); }
+.proof-item { text-wrap: balance; }
 
 /* ============ Sections ============ */
 .section { padding: 48px 0; }
@@ -548,7 +549,7 @@ small,
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 8px;
-  margin-bottom: 20px;
+  margin-bottom: 10px;
   padding-top: 14px;
   border-top: 1px solid rgba(255, 255, 255, 0.12);
 }
@@ -607,6 +608,23 @@ small,
   line-height: 1.5;
   letter-spacing: 0.02em;
 }
+.friend-desc {
+  font-size: 10.5px;
+  font-weight: 500;
+  line-height: 1.4;
+  letter-spacing: -0.02em;
+  color: var(--muted);
+  word-break: keep-all;
+  overflow-wrap: break-word;
+  text-wrap: balance;
+}
+.friends-note {
+  margin: 0 0 18px;
+  font-size: 12.5px;
+  line-height: 1.55;
+  color: rgba(255, 255, 255, 0.78);
+  text-wrap: balance;
+}
 @media (max-width: 439px) {
   .friends-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .friend-card { padding: 13px 8px 11px; }
@@ -645,8 +663,22 @@ small,
   font-weight: 700;
   letter-spacing: 0.1em;
   color: var(--navy-soft);
-  margin-bottom: 6px;
+  margin-bottom: 8px;
 }
+.program-thumb {
+  overflow: hidden;
+  margin-bottom: 14px;
+  border-radius: 12px;
+  border: 1px solid var(--line);
+  background: var(--paper);
+}
+.program-thumb img {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+.program-card:hover .program-thumb img { transform: scale(1.03); }
 .program-card h3 {
   font-size: 21px;
   color: var(--navy);
@@ -891,6 +923,28 @@ small,
   box-shadow: 0 12px 28px rgba(8, 36, 66, 0.12);
   background: var(--white);
 }
+
+/* ============ Photo gallery (Sub pages) ============ */
+.photo-gallery {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+}
+.photo-card {
+  overflow: hidden;
+  border-radius: 18px;
+  border: 1px solid var(--line);
+  background: var(--navy-deep);
+  box-shadow: 0 12px 28px rgba(8, 36, 66, 0.12);
+}
+.photo-card img {
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+  transition: transform 0.35s ease;
+}
+.photo-card:hover img { transform: scale(1.025); }
+.photo-card.portrait img { object-position: center 15%; }
 
 /* About hero */
 .about-grid {
@@ -1177,6 +1231,8 @@ footer {
   .contact-actions-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .check-box { padding: 36px 36px; }
   .check-box.compact { padding: 30px 32px; }
+  .photo-gallery { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+  .photo-gallery.cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .friends-grid { grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 10px; }
   .friend-card { padding: 14px 6px 12px; }
   .friend-emoji { width: 54px; height: 54px; font-size: 29px; }
