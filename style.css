@@ -35,6 +35,34 @@ img { display: block; max-width: 100%; height: auto; }
 a { color: inherit; text-decoration: none; }
 button { font-family: inherit; }
 
+/* ============ Korean line-breaking ============ */
+body {
+  word-break: keep-all;
+  overflow-wrap: break-word;
+}
+h1, h2, h3, h4,
+p, li, dd, dt, span, small,
+.btn, .nav-cta,
+.program-card h3, .info-card h3, .book-card h3, .book-feature h3 {
+  word-break: keep-all;
+  overflow-wrap: break-word;
+}
+/* Keep short blocks from leaving a one- or two-word orphan line */
+p, li, dd, dt, .check-note, .org-note { text-wrap: pretty; }
+h1, h2, h3, h4,
+.btn, .nav-cta,
+.hero-kicker, .hero-caption,
+.hero-lead, .hero-quote, .about-quote, .about-body,
+.sec-head p, .program-tagline,
+.check-box > p, .check-note,
+.cta-band p, .contact-box > p,
+.big-quote, .info-card p, .step-card p,
+.spec-row dd, .check-list li,
+.book-card p, .book-feature p, .org-note,
+.chip, .org-tag, .pill {
+  text-wrap: balance;
+}
+
 .serif { font-family: "Hahmlet", Georgia, serif; }
 
 .container {
@@ -507,15 +535,74 @@ button { font-family: inherit; }
   color: var(--rose);
   margin-top: 2px;
 }
-.friends-line {
-  font-size: 13px;
-  color: rgba(255, 255, 255, 0.78);
-  margin-bottom: 20px;
-  padding-top: 12px;
-  border-top: 1px solid rgba(255, 255, 255, 0.12);
-  word-break: keep-all;
+@media (max-width: 560px) {
+  .axis-chip small { display: none; }
 }
-.friends-line strong { color: #fff; }
+/* 6가지 마음 캐릭터 카드 */
+.friends-grid {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+  margin-bottom: 20px;
+  padding-top: 14px;
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+}
+.friend-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  padding: 12px 5px 10px;
+  border-radius: 16px;
+  background: var(--white);
+  border: 1px solid rgba(30, 58, 95, 0.12);
+  box-shadow: 0 4px 12px rgba(5, 22, 41, 0.16);
+  text-align: center;
+  transition: transform 0.18s ease, box-shadow 0.18s ease;
+}
+.friend-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(5, 22, 41, 0.24);
+}
+.friend-emoji {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 46px;
+  height: 46px;
+  flex: 0 0 auto;
+  border-radius: 50%;
+  background: var(--friend-bg, var(--paper));
+  border: 1px solid rgba(30, 58, 95, 0.08);
+  font-size: 25px;
+  line-height: 1;
+}
+.friend-card:nth-child(1) .friend-emoji { --friend-bg: #fff1e0; }
+.friend-card:nth-child(2) .friend-emoji { --friend-bg: #efeaf9; }
+.friend-card:nth-child(3) .friend-emoji { --friend-bg: #e6f5ec; }
+.friend-card:nth-child(4) .friend-emoji { --friend-bg: #fdecea; }
+.friend-card:nth-child(5) .friend-emoji { --friend-bg: #e8f2fb; }
+.friend-card:nth-child(6) .friend-emoji { --friend-bg: #e7f4f6; }
+.friend-name {
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.28;
+  letter-spacing: -0.03em;
+  color: var(--navy);
+}
+.friend-key {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: rgba(212, 137, 128, 0.16);
+  border: 1px solid rgba(212, 137, 128, 0.28);
+  color: #a2544b;
+  font-size: 10.5px;
+  font-weight: 700;
+  line-height: 1.5;
+  letter-spacing: 0.02em;
+}
 .check-note {
   margin-top: 12px;
   font-size: 12px;
@@ -1080,6 +1167,10 @@ footer {
   .contact-actions-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .check-box { padding: 36px 36px; }
   .check-box.compact { padding: 30px 32px; }
+  .friends-grid { grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 10px; }
+  .friend-card { padding: 14px 6px 12px; }
+  .friend-emoji { width: 54px; height: 54px; font-size: 29px; }
+  .friend-name { font-size: 13px; }
   .feedback-cta { flex-direction: row; align-items: center; justify-content: space-between; }
   .cta-band { padding: 36px 40px; }
   .page-hero { padding: 56px 0 60px; }
