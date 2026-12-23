@@ -1184,8 +1184,8 @@ small,
   font-weight: 500;
 }
 .contact-line span:last-child { color: var(--rose); font-size: 13px; white-space: nowrap; }
-.contact-note {
-  margin-top: 4px;
+.contact-box > .contact-note {
+  margin: 4px 0 0;
   font-size: 12.5px;
   color: rgba(255, 255, 255, 0.66);
 }
